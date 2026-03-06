@@ -1,0 +1,5 @@
+onkuur;pink;djc;3
+nosu;sky blue;cat;1000
+nosu;gray;cat;10
+sadat;pink;cat;10
+imrul;purple;dog;20
